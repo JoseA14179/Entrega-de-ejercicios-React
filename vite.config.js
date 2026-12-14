@@ -1,23 +1,26 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import { resolve } from "path";
+import { fileURLToPath, URL } from "node:url";
+
+const fromRoot = (relPath) =>
+    fileURLToPath(new URL(relPath, import.meta.url));
 
 export default defineConfig({
-    base: "/TU_REPO_EJERCICIOS/",
+    base: "/Entrega-de-ejercicios-React/",
     plugins: [react()],
     build: {
         rollupOptions: {
             input: {
-                main: resolve(__dirname, "index.html"),
-                ej1: resolve(__dirname, "ejercicio 1/index.html"),
-                ej2: resolve(__dirname, "ejercicio 2/index.html"),
-                ej3: resolve(__dirname, "ejercicio 3/index.html"),
-                ej4: resolve(__dirname, "ejercicio 4/index.html"),
-                ej5: resolve(__dirname, "ejercicio 5/index.html"),
-                ej6: resolve(__dirname, "ejercicio 6/index.html"),
-                ej7: resolve(__dirname, "ejercicio 7/index.html"),
-                ej8: resolve(__dirname, "ejercicio 8/index.html"),
-                ej9: resolve(__dirname, "ejercicio 9/index.html"),
+                main: fromRoot("./index.html"),
+                ej1: fromRoot("./ejercicio 1/ejercicio_1.html"),
+                ej2: fromRoot("./ejercicio 2/ejercicio_2.html"),
+                ej3: fromRoot("./ejercicio 3/ejercicio_3.html"),
+                ej4: fromRoot("./ejercicio 4/ejercicio_4.html"),
+                ej5: fromRoot("./ejercicio 5/ejercicio_5.html"),
+                ej6: fromRoot("./ejercicio 6/ejercicio_6.html"),
+                ej7: fromRoot("./ejercicio 7/ejercicio_7.html"),
+                ej8: fromRoot("./ejercicio 8/ejercicio_8.html"),
+                ej9: fromRoot("./ejercicio 9/ejercicio_9.html"),
             },
         },
     },
