@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { resolve } from "path";
@@ -21,4 +22,11 @@ export default defineConfig({
             },
         },
     },
+=======
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+    plugins: [react()],
+>>>>>>> c7c45314a8b44d20483f0439abbcbb21ac9d3264
 });
